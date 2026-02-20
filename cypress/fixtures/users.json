@@ -1,0 +1,20 @@
+{
+  "create": {
+    "firstName": "Yuri",
+    "surName": "Petrov"
+  },
+  "edit": {
+    "before": {
+      "firstName": "Ivan",
+      "surName": "Sidorov"
+    },
+    "after": {
+      "firstName": "Petr",
+      "surName": "Ivanov"
+    }
+  },
+  "delete": {
+    "firstName": "Alex",
+    "surName": "Smirnov"
+  }
+}
